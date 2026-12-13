@@ -1,0 +1,15 @@
+/_build_report.md
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pv-test-*/
+.venv/
+.env
+.DS_Store
+Thumbs.db
+/work/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3

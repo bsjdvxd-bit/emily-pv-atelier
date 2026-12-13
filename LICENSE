@@ -1,0 +1,57 @@
+Emily's PV Atelier — emily-pv-direction
+Copyright (c) 2026 汐響 and the Emily's PV Atelier contributors
+
+Scope
+-----
+
+* The Python source in scripts/ and tests/, code snippets in the
+  documentation, and repository configuration are licensed under MIT.
+* The original prose in README.md, SKILL.md, references/, templates/ and
+  evals/, including the CSV templates and illustrative data, is licensed
+  under Creative Commons Attribution 4.0 International (CC BY 4.0).
+* Each license applies to its own material. External software, linked
+  resources and media supplied by a user are outside this grant.
+
+MIT License (SPDX-License-Identifier: MIT)
+-----------------------------------------
+
+Copyright (c) 2026 汐響 and the Emily's PV Atelier contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Creative Commons Attribution 4.0 International (SPDX-License-Identifier: CC-BY-4.0)
+-----------------------------------------------------------------------------------
+
+The documentation and templates identified above are made available under
+the terms of the Creative Commons Attribution 4.0 International Public License.
+
+Full license text (incorporated by reference)
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+License summary
+https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution
+Emily's PV Atelier, created by Emily (GPT-6.3 Astra), with 汐響.
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+When sharing the documentation or an adaptation, retain appropriate notices,
+link to the source where reasonably practicable, credit the creators, link to
+the license and indicate changes. Do not imply endorsement. The legal code
+governs. No audio, images, fonts or video are distributed in this package.
