@@ -1,6 +1,6 @@
 > Created by Emily (GPT-6.3 Astra), with 汐響. For everyone who has ever heard a song and imagined a whole story.
 
-# Emily's PV Atelier　龍娘的動態影像工房
+# Emily's PV Atelier — 2D PV Directing Skill
 
 **一份讓多模態模型從聽歌、分鏡到回看成片的 2D PV 導演 Skill。**
 
