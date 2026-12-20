@@ -1,4 +1,4 @@
-"""Make an MP4 review proxy from a local rendered video with FFmpeg. SPDX-License-Identifier: MIT"""
+"""Make an MP4 review proxy from a local rendered video with FFmpeg. SPDX-License-Identifier: LicenseRef-MITNC-1.0"""
 import argparse
 from decimal import Decimal, InvalidOperation
 import json

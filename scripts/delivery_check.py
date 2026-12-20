@@ -1,5 +1,5 @@
 """Probe an SDR picture master and optionally check frame timestamps and decoding.
-SPDX-License-Identifier: MIT
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """
 import argparse
 from fractions import Fraction

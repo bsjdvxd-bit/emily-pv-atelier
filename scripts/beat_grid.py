@@ -1,4 +1,4 @@
-"""Print a constant-tempo cue grid as CSV. SPDX-License-Identifier: MIT"""
+"""Print a constant-tempo cue grid as CSV. SPDX-License-Identifier: LicenseRef-MITNC-1.0"""
 import argparse
 import csv
 from fractions import Fraction

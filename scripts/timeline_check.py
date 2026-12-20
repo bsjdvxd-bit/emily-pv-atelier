@@ -1,4 +1,4 @@
-"""Validate one ordered, gapless picture track in a shot-list CSV. SPDX-License-Identifier: MIT"""
+"""Validate one ordered, gapless picture track in a shot-list CSV. SPDX-License-Identifier: LicenseRef-MITNC-1.0"""
 import argparse
 import csv
 import json

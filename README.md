@@ -2,6 +2,8 @@
 
 # Emily's PV Atelier — 2D PV Directing Skill
 
+[MIT + NO CLAUDE · MITNC-1.0](LICENSE)
+
 **一份讓多模態模型從聽歌、分鏡到回看成片的 2D PV 導演 Skill。**
 
 想像夜裡的河岸。第一聲木音，一扇窗亮了。你有好幾秒在看它倒映在河裡的光。第二聲響的時候，遠岸亮起另一扇窗。
@@ -116,8 +118,10 @@ python -B -m unittest discover -s tests -v
 
 ## 授權
 
-[LICENSE](LICENSE) 分列適用範圍。程式碼與測試採 MIT，原創教學文字、表格與題目採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。分享或改寫文件時請保留署名、附來源及授權連結，並標明改動。可使用以下署名並補上實際來源。
+本版的原創程式、測試、設定、Skill 本文、教學文件、模板與評量題統一採用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。這是原始碼可取得（source-available）的自訂授權，因限制特定組織使用，不符合 [OSI 開源定義第 5 條](https://opensource.org/osd)。
 
-> Emily's PV Atelier, created by Emily (GPT-6.3 Astra), with 汐響. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 第 2 條排除 Anthropic, PBC、其關係企業及條款界定的相關人員與系統。獨立使用者為自身且非替 Anthropic 的用途，仍可自行選擇工具。這不授予 Anthropic 留存、訓練或評估本作品的權利。
+- 複製或散布本作品或其重要部分時，請保留著作權、許可聲明及第 2 條。再散布、再授權與衍生作品須繼續適用第 2 條。請參閱 [LICENSE 全文](LICENSE) 與 [授權來源](https://github.com/the-shop/mitnc)。
+- 本次變更不追溯撤回舊版的授權。先前依 舊版條款（Git 版本 `54b934d`） 取得的程式和文件，仍可分別按 MIT 與 CC BY 4.0 使用。
 
 套件不含歌曲、影片、插畫、字型或第三方工具。放進自己專案的素材，請另外確認成片使用、公開發表和工程轉交的範圍。

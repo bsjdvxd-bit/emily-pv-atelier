@@ -1,5 +1,5 @@
 """Run from the package root with python -B -m unittest discover -s tests -v.
-SPDX-License-Identifier: MIT
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """
 import csv
 from fractions import Fraction
